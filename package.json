@@ -1,0 +1,11 @@
+{
+  "name": "taskflow-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playground repository for TaskFlow's autonomous agents",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "build": "node -e \"console.log('build ok')\""
+  }
+}
